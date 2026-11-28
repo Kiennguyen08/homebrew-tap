@@ -1,6 +1,6 @@
 cask "ocleaner" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.0"
+  sha256 "d40bbc8e873b2b52eb947f174e3dfd59bd2f25c361b1c1b72a131411c54639b6"
 
   url "https://github.com/Kiennguyen08/ocleaner/releases/download/v#{version}/OCleaner-#{version}-arm64.dmg"
   name "OCleaner"
